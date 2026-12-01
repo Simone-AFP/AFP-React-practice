@@ -1,0 +1,9 @@
+{
+    "conventionalCommits.scopes": [
+        "newFile",
+        "newFeat",
+        "modify",
+        "n/a",
+        "intro"
+    ]
+}
