@@ -1,5 +1,5 @@
 {
-  "name": "cat-distribution-system",
+  "name": "cat-gallery",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -11,7 +11,8 @@
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "@react-buddy/ide-toolbox": "^2.5.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
